@@ -98,18 +98,18 @@ This application answers that question using a **Multiple Linear Regression** mo
 
 > Results computed from the actual trained model — not fabricated.
 
-| Metric          | Training Set | Test Set     |
-|-----------------|-------------|--------------|
-| R² Score        | 0.687        | **0.660**    |
-| MAE             | —            | **$128,103** |
-| RMSE            | —            | **$216,849** |
-| Samples used    | 3,638        | 910          |
+| Metric          | Training Set | Test Set       |
+|-----------------|--------------|----------------|
+| R² Score        | 0.6873       | **0.6601**     |
+| MAE             | —            | **$128,077.34** |
+| RMSE            | —            | **$216,834.45** |
+| Samples used    | 3,638        | 910            |
 
 **Interpretation:**
-- The model explains ~66% of the variance in house prices on unseen data.
-- On average, predictions are off by approximately **$128,000** in either direction.
-- The gap between train and test R² is small, indicating no serious overfitting.
-- RMSE > MAE suggests occasional larger errors on higher-value properties, which is typical for linear regression on skewed price distributions.
+- The model explains approximately 66% of the variance in house prices on unseen test data.
+- On average, the absolute difference between predicted and actual house prices is approximately $128,077.
+- The small gap between training and test R² scores suggests that the model generalizes reasonably well.
+- RMSE is higher than MAE, indicating that some predictions have larger errors than others.
 
 ---
 
@@ -219,13 +219,12 @@ python src/train_model.py
 
 ## 🌐 Deploying Publicly
 
-### Streamlit Community Cloud (Free)
-1. Push your project to a public GitHub repository.
-2. Go to [share.streamlit.io](https://share.streamlit.io).
-3. Connect your GitHub repo and set `app.py` as the entry point.
-4. Click **Deploy**.
-
-> Make sure `requirements.txt` is correct and `data/data.csv` is included in the repository.
+- Streamlit Community Cloud (Free)
+- Push your project to a public GitHub repository.
+- Go to share.streamlit.io.
+- Connect your GitHub repo and set app.py as the entry point.
+- Click Deploy.
+- Make sure requirements.txt is correct and data/data.csv is included in the repository.
 
 ---
 
