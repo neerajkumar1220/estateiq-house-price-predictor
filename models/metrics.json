@@ -1,0 +1,23 @@
+{
+    "r2_train": 0.6873409210139964,
+    "r2_test": 0.6600720215006386,
+    "mae_test": 128077.33775634391,
+    "rmse_test": 216834.45313866125,
+    "n_train": 3638,
+    "n_test": 910,
+    "n_total": 4548,
+    "features_used": [
+        "bedrooms",
+        "bathrooms",
+        "sqft_living",
+        "sqft_lot",
+        "floors",
+        "sqft_basement",
+        "yr_built",
+        "was_renovated",
+        "waterfront",
+        "view",
+        "condition",
+        "city"
+    ]
+}
